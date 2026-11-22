@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-11-22T15:15:50.694205+00:00",
+  "method": "npm audit --json and npm audit --omit=dev --json after isolated local dependency remediation",
+  "completeTree": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "productionDependencies": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "dependencyTreeValidation": "npm ls --all passed with no invalid dependency entries",
+  "versions": {
+    "zod": "4.6.7",
+    "drizzle-zod": "0.8.3",
+    "zod-validation-error": "5.0.0",
+    "@hookform/resolvers": "5.9.2",
+    "express": "4.22.3",
+    "proxy-addr": "2.0.8",
+    "lodash": "4.18.1",
+    "fast-xml-parser": "5.12.1",
+    "qs": "6.17.1",
+    "uuid": "11.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "drizzle-kit": "0.31.11"
+  },
+  "changes": [
+    "Migrated Zod 3 to 4 with compatible drizzle-zod, validation error formatter and form resolver",
+    "Replaced broad minimatch override with scoped compatible versions: glob uses 3.1.5; readdir-glob uses 5.1.9",
+    "Updated lodash to 4.18.1, avoiding both the vulnerable old pin and deprecated 4.18.0",
+    "Updated XML parser, query parser, UUID and legacy migration-tool esbuild dependency with local compatibility coverage",
+    "Regenerated lockfile from the declared dependencies to remove invalid stale override resolutions"
+  ],
+  "advisorySourcesForFixedFindings": [
+    "https://github.com/advisories/GHSA-jqcg-44mw-7w3h",
+    "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+    "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+    "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+    "https://github.com/advisories/GHSA-67mh-4wv8-2f99"
+  ],
+  "remaining": [],
+  "limits": [
+    "Zero reported npm advisories at this check, not a guarantee of no vulnerabilities or production certification",
+    "No actual provider account, deployed-host permission model or external delivery was verified",
+    "All local app tests and schema/library compatibility checks were rerun after the final dependency changes",
+    "Login screen visual checks cover local desktop/mobile English and Arabic only, not every page or interaction"
+  ]
+}

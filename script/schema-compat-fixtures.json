@@ -1,0 +1,1323 @@
+{
+  "baseline": "Round5 before Zod migration: zod 3.25.76, drizzle-zod 0.7.1",
+  "fixtures": [
+    {
+      "name": "insertBranchSchema",
+      "input": {
+        "name": "Synthetic review",
+        "tenantId": "Synthetic review"
+      },
+      "expected": {
+        "name": "Synthetic review",
+        "tenantId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertCompanyReportSchema",
+      "input": {
+        "tenantId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "title": "Synthetic review",
+        "problemDescription": "Synthetic review",
+        "rootCause": "Synthetic review",
+        "solution": "Synthetic review",
+        "recommendations": "Synthetic review"
+      },
+      "expected": {
+        "tenantId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "title": "Synthetic review",
+        "problemDescription": "Synthetic review",
+        "rootCause": "Synthetic review",
+        "solution": "Synthetic review",
+        "recommendations": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertConversationSchema",
+      "input": {
+        "title": "Synthetic review"
+      },
+      "expected": {
+        "title": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertCsatRatingSchema",
+      "input": {
+        "ticketId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "ratedByRole": "client_viewer",
+        "rating": -2147483648
+      },
+      "expected": {
+        "ticketId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "ratedByRole": "client_viewer",
+        "rating": -2147483648
+      }
+    },
+    {
+      "name": "insertDeviceSchema",
+      "input": {
+        "name": "Synthetic review",
+        "type": "laptop",
+        "serialNumber": "Synthetic review",
+        "model": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "location": "Synthetic review",
+        "purchaseDate": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "name": "Synthetic review",
+        "type": "laptop",
+        "serialNumber": "Synthetic review",
+        "model": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "location": "Synthetic review",
+        "purchaseDate": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "insertDevicesInventorySchema",
+      "input": {
+        "tenantId": "Synthetic review",
+        "name": "Synthetic review",
+        "category": "Laptop"
+      },
+      "expected": {
+        "tenantId": "Synthetic review",
+        "name": "Synthetic review",
+        "category": "Laptop"
+      }
+    },
+    {
+      "name": "insertDirectConversationSchema",
+      "input": {
+        "participantAId": "Synthetic review",
+        "participantBId": "Synthetic review"
+      },
+      "expected": {
+        "participantAId": "Synthetic review",
+        "participantBId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertDirectMessageSchema",
+      "input": {
+        "conversationId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review"
+      },
+      "expected": {
+        "conversationId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertEmployeeEvaluationSchema",
+      "input": {
+        "userId": "Synthetic review",
+        "evaluatorId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "rating": -2147483648,
+        "performance": "excellent"
+      },
+      "expected": {
+        "userId": "Synthetic review",
+        "evaluatorId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "rating": -2147483648,
+        "performance": "excellent"
+      }
+    },
+    {
+      "name": "insertEngineerAttendanceSchema",
+      "input": {
+        "engineerId": "Synthetic review"
+      },
+      "expected": {
+        "engineerId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertEngineerCompanyAssignmentSchema",
+      "input": {
+        "engineerId": "Synthetic review",
+        "companyId": "Synthetic review"
+      },
+      "expected": {
+        "engineerId": "Synthetic review",
+        "companyId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertEngineerRatingSchema",
+      "input": {
+        "ticketId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "rating": -2147483648
+      },
+      "expected": {
+        "ticketId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "rating": -2147483648
+      }
+    },
+    {
+      "name": "insertInventoryTransactionSchema",
+      "input": {
+        "sparePartId": "Synthetic review",
+        "type": "IN",
+        "quantity": -2147483648,
+        "reason": "Synthetic review",
+        "createdByUserId": "Synthetic review"
+      },
+      "expected": {
+        "sparePartId": "Synthetic review",
+        "type": "IN",
+        "quantity": -2147483648,
+        "reason": "Synthetic review",
+        "createdByUserId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertMessageSchema",
+      "input": {
+        "conversationId": "Synthetic review",
+        "role": "Synthetic review",
+        "content": "Synthetic review"
+      },
+      "expected": {
+        "conversationId": "Synthetic review",
+        "role": "Synthetic review",
+        "content": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertNetworkPingTargetSchema",
+      "input": {
+        "engineerId": "Synthetic review",
+        "label": "Synthetic review",
+        "ipAddress": "Synthetic review"
+      },
+      "expected": {
+        "engineerId": "Synthetic review",
+        "label": "Synthetic review",
+        "ipAddress": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertNotificationSchema",
+      "input": {
+        "userId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review"
+      },
+      "expected": {
+        "userId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertPayrollAllowanceSchema",
+      "input": {
+        "payrollSlipId": "Synthetic review",
+        "name": "Synthetic review",
+        "amount": "Synthetic review"
+      },
+      "expected": {
+        "payrollSlipId": "Synthetic review",
+        "name": "Synthetic review",
+        "amount": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertPayrollDeductionSchema",
+      "input": {
+        "payrollSlipId": "Synthetic review",
+        "amount": "Synthetic review",
+        "reason": "Synthetic review"
+      },
+      "expected": {
+        "payrollSlipId": "Synthetic review",
+        "amount": "Synthetic review",
+        "reason": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertPayrollSlipSchema",
+      "input": {
+        "engineerId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "baseSalary": "Synthetic review",
+        "netSalary": "Synthetic review"
+      },
+      "expected": {
+        "engineerId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "baseSalary": "Synthetic review",
+        "netSalary": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertProjectSchema",
+      "input": {
+        "name": "Synthetic review",
+        "startDate": "Synthetic review",
+        "endDate": "Synthetic review"
+      },
+      "expected": {
+        "name": "Synthetic review",
+        "startDate": "Synthetic review",
+        "endDate": "Synthetic review",
+        "engineerIds": [],
+        "milestones": []
+      }
+    },
+    {
+      "name": "insertPushSubscriptionSchema",
+      "input": {
+        "userId": "Synthetic review",
+        "endpoint": "Synthetic review",
+        "p256dh": "Synthetic review",
+        "auth": "Synthetic review"
+      },
+      "expected": {
+        "userId": "Synthetic review",
+        "endpoint": "Synthetic review",
+        "p256dh": "Synthetic review",
+        "auth": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertSlaRuleSchema",
+      "input": {
+        "name": "Synthetic review",
+        "priority": "low",
+        "responseTimeHours": -2147483648,
+        "resolutionTimeHours": -2147483648
+      },
+      "expected": {
+        "name": "Synthetic review",
+        "priority": "low",
+        "responseTimeHours": -2147483648,
+        "resolutionTimeHours": -2147483648
+      }
+    },
+    {
+      "name": "insertSparePartSchema",
+      "input": {
+        "partCode": "Synthetic review",
+        "name": "Synthetic review"
+      },
+      "expected": {
+        "partCode": "Synthetic review",
+        "name": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertTenantAlertSchema",
+      "input": {
+        "tenantId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review"
+      },
+      "expected": {
+        "tenantId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertTenantSchema",
+      "input": {
+        "name": "Synthetic review"
+      },
+      "expected": {
+        "name": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertTicketEventSchema",
+      "input": {
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "type": "CREATED"
+      },
+      "expected": {
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "type": "CREATED"
+      }
+    },
+    {
+      "name": "insertTicketMessageSchema",
+      "input": {
+        "ticketId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review"
+      },
+      "expected": {
+        "ticketId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertTicketRatingSchema",
+      "input": {
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "ratingOverall": -2147483648,
+        "createdByUserId": "Synthetic review"
+      },
+      "expected": {
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "ratingOverall": -2147483648,
+        "createdByUserId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertTicketSchema",
+      "input": {
+        "title": "Synthetic review",
+        "description": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "createdByUserId": "Synthetic review"
+      },
+      "expected": {
+        "title": "Synthetic review",
+        "description": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "createdByUserId": "Synthetic review"
+      }
+    },
+    {
+      "name": "insertUserSchema",
+      "input": {
+        "username": "Synthetic review",
+        "password": "Synthetic review",
+        "name": "Synthetic review",
+        "email": "Synthetic review"
+      },
+      "expected": {
+        "username": "Synthetic review",
+        "password": "Synthetic review",
+        "name": "Synthetic review",
+        "email": "Synthetic review"
+      }
+    },
+    {
+      "name": "selectBranchSchema",
+      "input": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "address": null,
+        "city": null,
+        "phone": null,
+        "tenantId": "Synthetic review",
+        "isActive": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "address": null,
+        "city": null,
+        "phone": null,
+        "tenantId": "Synthetic review",
+        "isActive": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectCompanyReportSchema",
+      "input": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "ticketId": null,
+        "title": "Synthetic review",
+        "category": "network",
+        "severity": "low",
+        "problemDescription": "Synthetic review",
+        "rootCause": "Synthetic review",
+        "solution": "Synthetic review",
+        "recommendations": "Synthetic review",
+        "status": "draft",
+        "attachments": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "ticketId": null,
+        "title": "Synthetic review",
+        "category": "network",
+        "severity": "low",
+        "problemDescription": "Synthetic review",
+        "rootCause": "Synthetic review",
+        "solution": "Synthetic review",
+        "recommendations": "Synthetic review",
+        "status": "draft",
+        "attachments": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectConversationSchema",
+      "input": {
+        "id": "Synthetic review",
+        "title": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "title": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectCsatRatingSchema",
+      "input": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "ratedByRole": "client_viewer",
+        "technicianId": null,
+        "rating": -2147483648,
+        "comment": null,
+        "submittedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "ratedByRole": "client_viewer",
+        "technicianId": null,
+        "rating": -2147483648,
+        "comment": null,
+        "submittedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectDeviceSchema",
+      "input": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "type": "laptop",
+        "serialNumber": "Synthetic review",
+        "model": "Synthetic review",
+        "manufacturer": null,
+        "specs": null,
+        "tenantId": "Synthetic review",
+        "branchId": null,
+        "assignedToUserId": null,
+        "location": "Synthetic review",
+        "status": "active",
+        "warrantyExpiresAt": null,
+        "purchaseDate": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "type": "laptop",
+        "serialNumber": "Synthetic review",
+        "model": "Synthetic review",
+        "manufacturer": null,
+        "specs": null,
+        "tenantId": "Synthetic review",
+        "branchId": null,
+        "assignedToUserId": null,
+        "location": "Synthetic review",
+        "status": "active",
+        "warrantyExpiresAt": null,
+        "purchaseDate": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectDevicesInventorySchema",
+      "input": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "name": "Synthetic review",
+        "category": "Laptop",
+        "brand": null,
+        "model": null,
+        "serialNumber": null,
+        "assetTag": null,
+        "status": "IN_STOCK",
+        "assignedToUserId": null,
+        "notes": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "name": "Synthetic review",
+        "category": "Laptop",
+        "brand": null,
+        "model": null,
+        "serialNumber": null,
+        "assetTag": null,
+        "status": "IN_STOCK",
+        "assignedToUserId": null,
+        "notes": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectDirectConversationSchema",
+      "input": {
+        "id": "Synthetic review",
+        "participantAId": "Synthetic review",
+        "participantBId": "Synthetic review",
+        "lastMessageAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "participantAId": "Synthetic review",
+        "participantBId": "Synthetic review",
+        "lastMessageAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectDirectMessageSchema",
+      "input": {
+        "id": "Synthetic review",
+        "conversationId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review",
+        "isRead": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "conversationId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review",
+        "isRead": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectEmployeeEvaluationSchema",
+      "input": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "evaluatorId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "rating": -2147483648,
+        "performance": "excellent",
+        "strengths": null,
+        "areasForImprovement": null,
+        "comments": null,
+        "criteriaCommitment": null,
+        "criteriaSocialIntelligence": null,
+        "criteriaLearning": null,
+        "criteriaInnovation": null,
+        "criteriaPerformanceQuality": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "evaluatorId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "rating": -2147483648,
+        "performance": "excellent",
+        "strengths": null,
+        "areasForImprovement": null,
+        "comments": null,
+        "criteriaCommitment": null,
+        "criteriaSocialIntelligence": null,
+        "criteriaLearning": null,
+        "criteriaInnovation": null,
+        "criteriaPerformanceQuality": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectEngineerAttendanceSchema",
+      "input": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "checkInTime": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "checkOutTime": null,
+        "checkInLatitude": null,
+        "checkInLongitude": null,
+        "checkInAddress": null,
+        "checkOutLatitude": null,
+        "checkOutLongitude": null,
+        "checkOutAddress": null,
+        "totalHours": null,
+        "notes": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "checkInTime": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "checkOutTime": null,
+        "checkInLatitude": null,
+        "checkInLongitude": null,
+        "checkInAddress": null,
+        "checkOutLatitude": null,
+        "checkOutLongitude": null,
+        "checkOutAddress": null,
+        "totalHours": null,
+        "notes": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectEngineerCompanyAssignmentSchema",
+      "input": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "companyId": "Synthetic review",
+        "isActive": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "companyId": "Synthetic review",
+        "isActive": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectEngineerRatingSchema",
+      "input": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "rating": -2147483648,
+        "comment": null,
+        "submittedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ratedByUserId": "Synthetic review",
+        "rating": -2147483648,
+        "comment": null,
+        "submittedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectInventoryTransactionSchema",
+      "input": {
+        "id": "Synthetic review",
+        "sparePartId": "Synthetic review",
+        "type": "IN",
+        "quantity": -2147483648,
+        "reason": "Synthetic review",
+        "createdByUserId": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "sparePartId": "Synthetic review",
+        "type": "IN",
+        "quantity": -2147483648,
+        "reason": "Synthetic review",
+        "createdByUserId": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectMessageSchema",
+      "input": {
+        "id": "Synthetic review",
+        "conversationId": "Synthetic review",
+        "role": "Synthetic review",
+        "content": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "conversationId": "Synthetic review",
+        "role": "Synthetic review",
+        "content": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectNetworkPingTargetSchema",
+      "input": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "label": "Synthetic review",
+        "ipAddress": "Synthetic review",
+        "deviceType": "server",
+        "lastStatus": "online",
+        "lastResponseMs": null,
+        "lastCheckedAt": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "label": "Synthetic review",
+        "ipAddress": "Synthetic review",
+        "deviceType": "server",
+        "lastStatus": "online",
+        "lastResponseMs": null,
+        "lastCheckedAt": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectNotificationSchema",
+      "input": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review",
+        "type": "info",
+        "isRead": false,
+        "link": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review",
+        "type": "info",
+        "isRead": false,
+        "link": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectPayrollAllowanceSchema",
+      "input": {
+        "id": "Synthetic review",
+        "payrollSlipId": "Synthetic review",
+        "name": "Synthetic review",
+        "amount": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "payrollSlipId": "Synthetic review",
+        "name": "Synthetic review",
+        "amount": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectPayrollDeductionSchema",
+      "input": {
+        "id": "Synthetic review",
+        "payrollSlipId": "Synthetic review",
+        "amount": "Synthetic review",
+        "reason": "Synthetic review",
+        "referenceType": null,
+        "referenceId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "payrollSlipId": "Synthetic review",
+        "amount": "Synthetic review",
+        "reason": "Synthetic review",
+        "referenceType": null,
+        "referenceId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectPayrollSlipSchema",
+      "input": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "baseSalary": "Synthetic review",
+        "allowances": "Synthetic review",
+        "deductionsTotal": "Synthetic review",
+        "netSalary": "Synthetic review",
+        "currency": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "engineerId": "Synthetic review",
+        "periodYearMonth": "Synthetic review",
+        "baseSalary": "Synthetic review",
+        "allowances": "Synthetic review",
+        "deductionsTotal": "Synthetic review",
+        "netSalary": "Synthetic review",
+        "currency": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectProjectSchema",
+      "input": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "clientId": null,
+        "status": "active",
+        "progress": -2147483648,
+        "startDate": "Synthetic review",
+        "endDate": "Synthetic review",
+        "description": "Synthetic review",
+        "engineerIds": [],
+        "milestones": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "clientId": null,
+        "status": "active",
+        "progress": -2147483648,
+        "startDate": "Synthetic review",
+        "endDate": "Synthetic review",
+        "description": "Synthetic review",
+        "engineerIds": [],
+        "milestones": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectPushSubscriptionSchema",
+      "input": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "endpoint": "Synthetic review",
+        "p256dh": "Synthetic review",
+        "auth": "Synthetic review",
+        "userAgent": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "userId": "Synthetic review",
+        "endpoint": "Synthetic review",
+        "p256dh": "Synthetic review",
+        "auth": "Synthetic review",
+        "userAgent": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectSlaRuleSchema",
+      "input": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "priority": "low",
+        "responseTimeHours": -2147483648,
+        "resolutionTimeHours": -2147483648
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "priority": "low",
+        "responseTimeHours": -2147483648,
+        "resolutionTimeHours": -2147483648
+      }
+    },
+    {
+      "name": "selectSparePartSchema",
+      "input": {
+        "id": "Synthetic review",
+        "partCode": "Synthetic review",
+        "name": "Synthetic review",
+        "model": null,
+        "serialNumber": null,
+        "category": null,
+        "unitCost": "Synthetic review",
+        "qtyAvailable": -2147483648,
+        "minStock": -2147483648,
+        "tenantId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "partCode": "Synthetic review",
+        "name": "Synthetic review",
+        "model": null,
+        "serialNumber": null,
+        "category": null,
+        "unitCost": "Synthetic review",
+        "qtyAvailable": -2147483648,
+        "minStock": -2147483648,
+        "tenantId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTenantAlertSchema",
+      "input": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review",
+        "severity": "critical",
+        "category": "network",
+        "isActive": false,
+        "isAiGenerated": false,
+        "expiresAt": null,
+        "createdByUserId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "title": "Synthetic review",
+        "message": "Synthetic review",
+        "severity": "critical",
+        "category": "network",
+        "isActive": false,
+        "isAiGenerated": false,
+        "expiresAt": null,
+        "createdByUserId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTenantSchema",
+      "input": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "status": "active",
+        "logo": null,
+        "website": null,
+        "contactPerson": null,
+        "phone": null,
+        "email": null,
+        "joinedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "name": "Synthetic review",
+        "status": "active",
+        "logo": null,
+        "website": null,
+        "contactPerson": null,
+        "phone": null,
+        "email": null,
+        "joinedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTicketEventSchema",
+      "input": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "type": "CREATED",
+        "meta": null,
+        "createdByUserId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "type": "CREATED",
+        "meta": null,
+        "createdByUserId": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTicketMessageSchema",
+      "input": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review",
+        "isInternalNote": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "senderId": "Synthetic review",
+        "text": "Synthetic review",
+        "isInternalNote": false,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTicketRatingSchema",
+      "input": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "ratingOverall": -2147483648,
+        "comment": null,
+        "createdByUserId": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "tenantId": "Synthetic review",
+        "ticketId": "Synthetic review",
+        "ratingOverall": -2147483648,
+        "comment": null,
+        "createdByUserId": "Synthetic review",
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "selectTicketSchema",
+      "input": {
+        "id": "Synthetic review",
+        "title": "Synthetic review",
+        "description": "Synthetic review",
+        "ticketType": "issue",
+        "category": "hardware",
+        "status": "open",
+        "priority": "low",
+        "tenantId": "Synthetic review",
+        "branchId": null,
+        "deviceId": null,
+        "createdByUserId": "Synthetic review",
+        "assignedToEngineerId": null,
+        "technicianHourlyRateAtAssign": "Synthetic review",
+        "technicianCurrencyAtAssign": "Synthetic review",
+        "slaStatus": null,
+        "slaBreachTime": null,
+        "totalCost": null,
+        "attachments": null,
+        "slaResponseDueAt": null,
+        "slaResolveDueAt": null,
+        "firstResponseAt": null,
+        "resolvedAt": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "closedAt": null
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "title": "Synthetic review",
+        "description": "Synthetic review",
+        "ticketType": "issue",
+        "category": "hardware",
+        "status": "open",
+        "priority": "low",
+        "tenantId": "Synthetic review",
+        "branchId": null,
+        "deviceId": null,
+        "createdByUserId": "Synthetic review",
+        "assignedToEngineerId": null,
+        "technicianHourlyRateAtAssign": "Synthetic review",
+        "technicianCurrencyAtAssign": "Synthetic review",
+        "slaStatus": null,
+        "slaBreachTime": null,
+        "totalCost": null,
+        "attachments": null,
+        "slaResponseDueAt": null,
+        "slaResolveDueAt": null,
+        "firstResponseAt": null,
+        "resolvedAt": null,
+        "createdAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "updatedAt": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        },
+        "closedAt": null
+      }
+    },
+    {
+      "name": "selectUserSchema",
+      "input": {
+        "id": "Synthetic review",
+        "username": "Synthetic review",
+        "password": "Synthetic review",
+        "name": "Synthetic review",
+        "email": "Synthetic review",
+        "role": "admin",
+        "status": "active",
+        "tenantId": null,
+        "isSystemAdmin": false,
+        "isEngineer": false,
+        "hourlyRate": "Synthetic review",
+        "currency": "Synthetic review",
+        "lastActive": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      },
+      "expected": {
+        "id": "Synthetic review",
+        "username": "Synthetic review",
+        "password": "Synthetic review",
+        "name": "Synthetic review",
+        "email": "Synthetic review",
+        "role": "admin",
+        "status": "active",
+        "tenantId": null,
+        "isSystemAdmin": false,
+        "isEngineer": false,
+        "hourlyRate": "Synthetic review",
+        "currency": "Synthetic review",
+        "lastActive": {
+          "$fixtureDate": "2026-01-15T12:00:00.000Z"
+        }
+      }
+    }
+  ]
+}

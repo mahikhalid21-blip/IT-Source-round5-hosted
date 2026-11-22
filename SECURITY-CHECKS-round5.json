@@ -1,0 +1,1794 @@
+{
+  "round": "round5-final-reviewed",
+  "suites": {
+    "security": {
+      "testedAt": "2026-11-22T15:23:21.483Z",
+      "total": 47,
+      "passed": 47,
+      "scope": "Local mocked storage adapter, real PostgreSQL and app routes",
+      "results": [
+        {
+          "name": "Anonymous blocked /api/tickets",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /api/users",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /api/sla-rules",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /api/uploads/request-url",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /objects/uploads/tenant/company-a/12345678-1234-1234-1234-123456789abc",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /api/secretary/files",
+          "pass": true
+        },
+        {
+          "name": "Anonymous blocked /api/admin/dashboard/summary",
+          "pass": true
+        },
+        {
+          "name": "Hosted public route disabled /api/public/tenants",
+          "pass": true
+        },
+        {
+          "name": "Hosted public route disabled /api/public/tenants/company-a/user-count",
+          "pass": true
+        },
+        {
+          "name": "Hosted public route disabled /api/public/register",
+          "pass": true
+        },
+        {
+          "name": "Bad setup key denied",
+          "pass": true
+        },
+        {
+          "name": "Atomic first-admin creation",
+          "pass": true
+        },
+        {
+          "name": "Exactly one first admin",
+          "pass": true
+        },
+        {
+          "name": "Restricted login admin",
+          "pass": true
+        },
+        {
+          "name": "Restricted login a",
+          "pass": true
+        },
+        {
+          "name": "Restricted login b",
+          "pass": true
+        },
+        {
+          "name": "Restricted login engineer",
+          "pass": true
+        },
+        {
+          "name": "Restricted login tenantadmin",
+          "pass": true
+        },
+        {
+          "name": "Own tenant upload succeeds",
+          "pass": true
+        },
+        {
+          "name": "Upload bound to tenant from session",
+          "pass": true
+        },
+        {
+          "name": "Client cannot select foreign upload tenant",
+          "pass": true
+        },
+        {
+          "name": "Tenant file read a",
+          "pass": true
+        },
+        {
+          "name": "Tenant file read b",
+          "pass": true
+        },
+        {
+          "name": "Tenant file read engineer",
+          "pass": true
+        },
+        {
+          "name": "Tenant file read admin",
+          "pass": true
+        },
+        {
+          "name": "Authorized download private",
+          "pass": true
+        },
+        {
+          "name": "Engineer cannot upload to unassigned company",
+          "pass": true
+        },
+        {
+          "name": "Staff personal upload succeeds",
+          "pass": true
+        },
+        {
+          "name": "Tenant cannot read staff private object",
+          "pass": true
+        },
+        {
+          "name": "Unowned or invalid file path denied /objects/uploads/old-uuid",
+          "pass": true
+        },
+        {
+          "name": "Unowned or invalid file path denied /objects/secretary/secret.txt",
+          "pass": true
+        },
+        {
+          "name": "Unowned or invalid file path denied /objects/uploads/tenant/company-b/12345678-1234-1234-1234-123456789abc",
+          "pass": true
+        },
+        {
+          "name": "Unowned or invalid file path denied /objects/uploads/tenant/company-a/not-a-uuid",
+          "pass": true
+        },
+        {
+          "name": "Tenant admin denied shared secretary GET/api/secretary/files",
+          "pass": true
+        },
+        {
+          "name": "IT admin shared secretary GET/api/secretary/files",
+          "pass": true
+        },
+        {
+          "name": "Tenant admin denied shared secretary POST/api/secretary/files/upload",
+          "pass": true
+        },
+        {
+          "name": "IT admin shared secretary POST/api/secretary/files/upload",
+          "pass": true
+        },
+        {
+          "name": "Tenant admin denied shared secretary POST/api/secretary/files/upload-url",
+          "pass": true
+        },
+        {
+          "name": "IT admin shared secretary POST/api/secretary/files/upload-url",
+          "pass": true
+        },
+        {
+          "name": "Tenant admin denied shared secretary GET/api/secretary/files/download/mock/private/secretary/test.txt",
+          "pass": true
+        },
+        {
+          "name": "IT admin shared secretary GET/api/secretary/files/download/mock/private/secretary/test.txt",
+          "pass": true
+        },
+        {
+          "name": "Tenant admin denied shared secretary DELETE/api/secretary/files/mock/private/secretary/test.txt",
+          "pass": true
+        },
+        {
+          "name": "IT admin shared secretary DELETE/api/secretary/files/mock/private/secretary/test.txt",
+          "pass": true
+        },
+        {
+          "name": "Secretary foreign bucket denied",
+          "pass": true
+        },
+        {
+          "name": "Secretary foreign prefix denied",
+          "pass": true
+        },
+        {
+          "name": "Hosted weak new password denied",
+          "pass": true
+        },
+        {
+          "name": "Inactive file session denied",
+          "pass": true
+        }
+      ]
+    },
+    "defaults": {
+      "testedAt": "2026-11-22T15:23:22.457Z",
+      "total": 9,
+      "passed": 9,
+      "scope": "Built production server on loopback, restricted defaults",
+      "results": [
+        {
+          "name": "Hosted setup disabled without ENABLE_SETUP",
+          "pass": true
+        },
+        {
+          "name": "Social login disabled without explicit opt-in",
+          "pass": true
+        },
+        {
+          "name": "No private source served at /.env",
+          "pass": true
+        },
+        {
+          "name": "No private source served at /server/routes.ts",
+          "pass": true
+        },
+        {
+          "name": "No private source served at /script/security-demo-tests.mjs",
+          "pass": true
+        },
+        {
+          "name": "Built production login works on loopback",
+          "pass": true
+        },
+        {
+          "name": "Storage disabled by default /api/uploads/request-url",
+          "pass": true
+        },
+        {
+          "name": "Storage disabled by default /api/secretary/files",
+          "pass": true
+        },
+        {
+          "name": "Storage disabled by default /objects/uploads/user/default_probe/12345678-1234-1234-1234-123456789abc",
+          "pass": true
+        }
+      ]
+    },
+    "services": {
+      "testedAt": "2026-11-22T15:23:19.802Z",
+      "total": 10,
+      "passed": 10,
+      "scope": "Mock fetch responses; no actual provider calls, no delivery claim",
+      "results": [
+        {
+          "name": "Email disabled despite injected key",
+          "pass": true
+        },
+        {
+          "name": "WhatsApp disabled despite injected token",
+          "pass": true
+        },
+        {
+          "name": "No network call while disabled",
+          "pass": true
+        },
+        {
+          "name": "SDK rejection new-ticket returns false",
+          "pass": true
+        },
+        {
+          "name": "SDK rejection assignment returns false",
+          "pass": true
+        },
+        {
+          "name": "SDK rejection secretary throws, never claims success",
+          "pass": true
+        },
+        {
+          "name": "Mock provider acceptance new-ticket",
+          "pass": true
+        },
+        {
+          "name": "Mock provider acceptance assignment",
+          "pass": true
+        },
+        {
+          "name": "Mock provider acceptance secretary",
+          "pass": true
+        },
+        {
+          "name": "No inherited assignment recipient",
+          "pass": true
+        }
+      ]
+    },
+    "startup": {
+      "testedAt": "2026-11-22T15:23:25.361Z",
+      "total": 3,
+      "passed": 3,
+      "scope": "Actual built server startup failure checks",
+      "results": [
+        {
+          "name": "Known seed passwords rejected",
+          "pass": true
+        },
+        {
+          "name": "Missing session secret rejected",
+          "pass": true
+        },
+        {
+          "name": "Same session and setup secrets rejected",
+          "pass": true
+        }
+      ]
+    },
+    "compatibility": {
+      "testedAt": "2026-11-22T15:23:19.695Z",
+      "total": 251,
+      "passed": 251,
+      "scope": "60 prior-version insert/select schema fixtures, normalization, rejection and error formatting; local library roundtrips only",
+      "results": [
+        {
+          "name": "insertBranchSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertBranchSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertBranchSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertBranchSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertCompanyReportSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertCompanyReportSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertCompanyReportSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertCompanyReportSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertConversationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertConversationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertConversationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertConversationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertCsatRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertCsatRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertCsatRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertCsatRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertDeviceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertDeviceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertDeviceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertDeviceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertDevicesInventorySchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertDevicesInventorySchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertDevicesInventorySchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertDevicesInventorySchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertDirectConversationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertDirectConversationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertDirectConversationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertDirectConversationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertDirectMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertDirectMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertDirectMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertDirectMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertEmployeeEvaluationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertEmployeeEvaluationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertEmployeeEvaluationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertEmployeeEvaluationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerAttendanceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerAttendanceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerAttendanceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerAttendanceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerCompanyAssignmentSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerCompanyAssignmentSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerCompanyAssignmentSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerCompanyAssignmentSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertEngineerRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertInventoryTransactionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertInventoryTransactionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertInventoryTransactionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertInventoryTransactionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertNetworkPingTargetSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertNetworkPingTargetSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertNetworkPingTargetSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertNetworkPingTargetSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertNotificationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertNotificationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertNotificationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertNotificationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollAllowanceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollAllowanceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollAllowanceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollAllowanceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollDeductionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollDeductionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollDeductionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollDeductionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollSlipSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollSlipSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollSlipSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertPayrollSlipSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertProjectSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertProjectSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertProjectSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertProjectSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertPushSubscriptionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertPushSubscriptionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertPushSubscriptionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertPushSubscriptionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertSlaRuleSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertSlaRuleSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertSlaRuleSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertSlaRuleSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertSparePartSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertSparePartSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertSparePartSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertSparePartSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTenantAlertSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTenantAlertSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTenantAlertSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTenantAlertSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTenantSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTenantSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTenantSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTenantSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTicketEventSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTicketEventSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTicketEventSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTicketEventSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTicketMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTicketMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTicketMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTicketMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTicketRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTicketRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTicketRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTicketRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertTicketSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertTicketSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertTicketSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertTicketSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "insertUserSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "insertUserSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "insertUserSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "insertUserSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectBranchSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectBranchSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectBranchSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectBranchSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectCompanyReportSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectCompanyReportSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectCompanyReportSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectCompanyReportSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectConversationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectConversationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectConversationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectConversationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectCsatRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectCsatRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectCsatRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectCsatRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectDeviceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectDeviceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectDeviceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectDeviceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectDevicesInventorySchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectDevicesInventorySchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectDevicesInventorySchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectDevicesInventorySchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectDirectConversationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectDirectConversationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectDirectConversationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectDirectConversationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectDirectMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectDirectMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectDirectMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectDirectMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectEmployeeEvaluationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectEmployeeEvaluationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectEmployeeEvaluationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectEmployeeEvaluationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerAttendanceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerAttendanceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerAttendanceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerAttendanceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerCompanyAssignmentSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerCompanyAssignmentSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerCompanyAssignmentSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerCompanyAssignmentSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectEngineerRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectInventoryTransactionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectInventoryTransactionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectInventoryTransactionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectInventoryTransactionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectNetworkPingTargetSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectNetworkPingTargetSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectNetworkPingTargetSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectNetworkPingTargetSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectNotificationSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectNotificationSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectNotificationSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectNotificationSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollAllowanceSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollAllowanceSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollAllowanceSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollAllowanceSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollDeductionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollDeductionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollDeductionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollDeductionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollSlipSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollSlipSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollSlipSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectPayrollSlipSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectProjectSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectProjectSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectProjectSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectProjectSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectPushSubscriptionSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectPushSubscriptionSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectPushSubscriptionSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectPushSubscriptionSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectSlaRuleSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectSlaRuleSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectSlaRuleSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectSlaRuleSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectSparePartSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectSparePartSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectSparePartSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectSparePartSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTenantAlertSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTenantAlertSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTenantAlertSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTenantAlertSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTenantSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTenantSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTenantSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTenantSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTicketEventSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTicketEventSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTicketEventSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTicketEventSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTicketMessageSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTicketMessageSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTicketMessageSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTicketMessageSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTicketRatingSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTicketRatingSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTicketRatingSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTicketRatingSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectTicketSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectTicketSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectTicketSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectTicketSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "selectUserSchema accepts prior valid fixture",
+          "pass": true
+        },
+        {
+          "name": "selectUserSchema preserves normalized output",
+          "pass": true
+        },
+        {
+          "name": "selectUserSchema rejects invalid object",
+          "pass": true
+        },
+        {
+          "name": "selectUserSchema validation error formatter works",
+          "pass": true
+        },
+        {
+          "name": "User enum rejects unknown role",
+          "pass": true
+        },
+        {
+          "name": "Project nested milestone type rejected",
+          "pass": true
+        },
+        {
+          "name": "Project omitted arrays retain defaults",
+          "pass": true
+        },
+        {
+          "name": "Unknown object field stripped",
+          "pass": true
+        },
+        {
+          "name": "Constrained array rejects oversized input",
+          "pass": true
+        },
+        {
+          "name": "XLSX export writes ZIP buffer",
+          "pass": true
+        },
+        {
+          "name": "XLSX roundtrip retains cells",
+          "pass": true
+        },
+        {
+          "name": "XML builder/parser compatible",
+          "pass": true
+        },
+        {
+          "name": "HTTP query parse remains compatible",
+          "pass": true
+        },
+        {
+          "name": "UUID API still works for SDK/export dependencies",
+          "pass": true
+        },
+        {
+          "name": "Legacy glob consumer compatible with minimatch override",
+          "pass": true
+        }
+      ]
+    },
+    "core": {
+      "testedAt": "2026-11-22T15:23:24.159Z",
+      "total": 115,
+      "passed": 115,
+      "scope": "Actual built app and disposable PostgreSQL on loopback",
+      "results": [
+        {
+          "name": "Login admin",
+          "pass": true
+        },
+        {
+          "name": "Login manager",
+          "pass": true
+        },
+        {
+          "name": "Login employee",
+          "pass": true
+        },
+        {
+          "name": "Login engineer",
+          "pass": true
+        },
+        {
+          "name": "Login maintenance",
+          "pass": true
+        },
+        {
+          "name": "Unauthenticated GET /api/sla-rules",
+          "pass": true
+        },
+        {
+          "name": "Unauthenticated POST /api/sla-rules",
+          "pass": true
+        },
+        {
+          "name": "Unauthenticated GET /api/projects",
+          "pass": true
+        },
+        {
+          "name": "SLA write rejected manager",
+          "pass": true
+        },
+        {
+          "name": "SLA write rejected employee",
+          "pass": true
+        },
+        {
+          "name": "SLA write rejected engineer",
+          "pass": true
+        },
+        {
+          "name": "SLA write rejected maintenance",
+          "pass": true
+        },
+        {
+          "name": "SLA read admin",
+          "pass": true
+        },
+        {
+          "name": "SLA validation negative hours",
+          "pass": true
+        },
+        {
+          "name": "SLA validation fractional hours",
+          "pass": true
+        },
+        {
+          "name": "SLA validation wrong type",
+          "pass": true
+        },
+        {
+          "name": "SLA validation resolution before response",
+          "pass": true
+        },
+        {
+          "name": "SLA validation unknown field",
+          "pass": true
+        },
+        {
+          "name": "SLA valid save",
+          "pass": true
+        },
+        {
+          "name": "Duplicate priority rejected",
+          "pass": true
+        },
+        {
+          "name": "New ticket created using stored SLA",
+          "pass": true
+        },
+        {
+          "name": "New SLA 3h / 9h due dates",
+          "pass": true
+        },
+        {
+          "name": "Ticket lifecycle in_progress",
+          "pass": true
+        },
+        {
+          "name": "Ticket lifecycle resolved",
+          "pass": true
+        },
+        {
+          "name": "Ticket lifecycle closed",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied manager tickets single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied manager tickets messages",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied manager tickets events",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied manager branches single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied manager reports single",
+          "pass": true
+        },
+        {
+          "name": "Scoped list manager /api/tickets",
+          "pass": true
+        },
+        {
+          "name": "Scoped list manager /api/devices",
+          "pass": true
+        },
+        {
+          "name": "Scoped list manager /api/users",
+          "pass": true
+        },
+        {
+          "name": "Scoped list manager /api/spare-parts",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied employee tickets single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied employee tickets messages",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied employee tickets events",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied employee branches single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied employee reports single",
+          "pass": true
+        },
+        {
+          "name": "Scoped list employee /api/tickets",
+          "pass": true
+        },
+        {
+          "name": "Scoped list employee /api/devices",
+          "pass": true
+        },
+        {
+          "name": "Scoped list employee /api/users",
+          "pass": true
+        },
+        {
+          "name": "Scoped list employee /api/spare-parts",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets messages",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets events",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied engineer branches single",
+          "pass": true
+        },
+        {
+          "name": "Cross-company denied engineer reports single",
+          "pass": true
+        },
+        {
+          "name": "Scoped list engineer /api/tickets",
+          "pass": true
+        },
+        {
+          "name": "Scoped list engineer /api/devices",
+          "pass": true
+        },
+        {
+          "name": "Scoped list engineer /api/users",
+          "pass": true
+        },
+        {
+          "name": "Scoped list engineer /api/spare-parts",
+          "pass": true
+        },
+        {
+          "name": "Projects denied manager",
+          "pass": true
+        },
+        {
+          "name": "Projects denied employee",
+          "pass": true
+        },
+        {
+          "name": "Projects denied engineer",
+          "pass": true
+        },
+        {
+          "name": "Projects staff admin",
+          "pass": true
+        },
+        {
+          "name": "Projects staff maintenance",
+          "pass": true
+        },
+        {
+          "name": "Client cannot read own-company draft",
+          "pass": true
+        },
+        {
+          "name": "Client cannot edit report",
+          "pass": true
+        },
+        {
+          "name": "Manager cannot promote self to IT admin",
+          "pass": true
+        },
+        {
+          "name": "Manager cannot create IT staff",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company UPDATE manager",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company UPDATE employee",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company UPDATE engineer",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company UPDATE viewer",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin tickets",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin branches",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin devices",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin spare_parts",
+          "pass": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin company_reports",
+          "pass": true
+        },
+        {
+          "name": "DB empty identity denies all rows",
+          "pass": true
+        },
+        {
+          "name": "Transaction resets role and identity",
+          "pass": true
+        },
+        {
+          "name": "20 concurrent requests keep company contexts separate",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company DELETE manager",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign ticket manager",
+          "pass": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company manager",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign message manager",
+          "pass": true
+        },
+        {
+          "name": "DB SPOOF child company manager",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company DELETE engineer",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign ticket engineer",
+          "pass": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company engineer",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign message engineer",
+          "pass": true
+        },
+        {
+          "name": "DB SPOOF child company engineer",
+          "pass": true
+        },
+        {
+          "name": "DB cross-company DELETE viewer",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign ticket viewer",
+          "pass": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company viewer",
+          "pass": true
+        },
+        {
+          "name": "DB INSERT foreign message viewer",
+          "pass": true
+        },
+        {
+          "name": "DB SPOOF child company viewer",
+          "pass": true
+        },
+        {
+          "name": "Stale staff session loses privilege immediately",
+          "pass": true
+        },
+        {
+          "name": "Inactive account session rejected immediately",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "warning": "Local checks only. Storage and service responses are mocked. No provider delivery or deployed security claim."
+}

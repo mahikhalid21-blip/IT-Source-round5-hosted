@@ -1,0 +1,665 @@
+{
+  "review": "IT Source cumulative round4, separate copy",
+  "reviewDate": "2026-11-22",
+  "environment": {
+    "os": "Linux",
+    "database": "PostgreSQL 14, new disposable synthetic database",
+    "runtime": "Node.js 22",
+    "externalAccountsUsed": false
+  },
+  "checks": {
+    "npmCi": "passed",
+    "typescript": "passed, zero errors",
+    "productionBuild": "passed, bundle-size warning only",
+    "apiDatabase": {
+      "passed": 115,
+      "total": 115,
+      "testedAt": "2026-11-22T14:17:55.885Z",
+      "tests": [
+        {
+          "name": "Login admin",
+          "passed": true
+        },
+        {
+          "name": "Login manager",
+          "passed": true
+        },
+        {
+          "name": "Login employee",
+          "passed": true
+        },
+        {
+          "name": "Login engineer",
+          "passed": true
+        },
+        {
+          "name": "Login maintenance",
+          "passed": true
+        },
+        {
+          "name": "Unauthenticated GET /api/sla-rules",
+          "passed": true
+        },
+        {
+          "name": "Unauthenticated POST /api/sla-rules",
+          "passed": true
+        },
+        {
+          "name": "Unauthenticated GET /api/projects",
+          "passed": true
+        },
+        {
+          "name": "SLA write rejected manager",
+          "passed": true
+        },
+        {
+          "name": "SLA write rejected employee",
+          "passed": true
+        },
+        {
+          "name": "SLA write rejected engineer",
+          "passed": true
+        },
+        {
+          "name": "SLA write rejected maintenance",
+          "passed": true
+        },
+        {
+          "name": "SLA read admin",
+          "passed": true
+        },
+        {
+          "name": "SLA validation negative hours",
+          "passed": true
+        },
+        {
+          "name": "SLA validation fractional hours",
+          "passed": true
+        },
+        {
+          "name": "SLA validation wrong type",
+          "passed": true
+        },
+        {
+          "name": "SLA validation resolution before response",
+          "passed": true
+        },
+        {
+          "name": "SLA validation unknown field",
+          "passed": true
+        },
+        {
+          "name": "SLA valid save",
+          "passed": true
+        },
+        {
+          "name": "Duplicate priority rejected",
+          "passed": true
+        },
+        {
+          "name": "New ticket created using stored SLA",
+          "passed": true
+        },
+        {
+          "name": "New SLA 3h / 9h due dates",
+          "passed": true
+        },
+        {
+          "name": "Ticket lifecycle in_progress",
+          "passed": true
+        },
+        {
+          "name": "Ticket lifecycle resolved",
+          "passed": true
+        },
+        {
+          "name": "Ticket lifecycle closed",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied manager tickets single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied manager tickets messages",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied manager tickets events",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied manager branches single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied manager reports single",
+          "passed": true
+        },
+        {
+          "name": "Scoped list manager /api/tickets",
+          "passed": true
+        },
+        {
+          "name": "Scoped list manager /api/devices",
+          "passed": true
+        },
+        {
+          "name": "Scoped list manager /api/users",
+          "passed": true
+        },
+        {
+          "name": "Scoped list manager /api/spare-parts",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied employee tickets single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied employee tickets messages",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied employee tickets events",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied employee branches single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied employee reports single",
+          "passed": true
+        },
+        {
+          "name": "Scoped list employee /api/tickets",
+          "passed": true
+        },
+        {
+          "name": "Scoped list employee /api/devices",
+          "passed": true
+        },
+        {
+          "name": "Scoped list employee /api/users",
+          "passed": true
+        },
+        {
+          "name": "Scoped list employee /api/spare-parts",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets messages",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied engineer tickets events",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied engineer branches single",
+          "passed": true
+        },
+        {
+          "name": "Cross-company denied engineer reports single",
+          "passed": true
+        },
+        {
+          "name": "Scoped list engineer /api/tickets",
+          "passed": true
+        },
+        {
+          "name": "Scoped list engineer /api/devices",
+          "passed": true
+        },
+        {
+          "name": "Scoped list engineer /api/users",
+          "passed": true
+        },
+        {
+          "name": "Scoped list engineer /api/spare-parts",
+          "passed": true
+        },
+        {
+          "name": "Projects denied manager",
+          "passed": true
+        },
+        {
+          "name": "Projects denied employee",
+          "passed": true
+        },
+        {
+          "name": "Projects denied engineer",
+          "passed": true
+        },
+        {
+          "name": "Projects staff admin",
+          "passed": true
+        },
+        {
+          "name": "Projects staff maintenance",
+          "passed": true
+        },
+        {
+          "name": "Client cannot read own-company draft",
+          "passed": true
+        },
+        {
+          "name": "Client cannot edit report",
+          "passed": true
+        },
+        {
+          "name": "Manager cannot promote self to IT admin",
+          "passed": true
+        },
+        {
+          "name": "Manager cannot create IT staff",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT manager company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company UPDATE manager",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT employee company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company UPDATE employee",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT engineer company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company UPDATE engineer",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT viewer company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company UPDATE viewer",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT maintenance company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin tickets",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin branches",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin devices",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin spare_parts",
+          "passed": true
+        },
+        {
+          "name": "DB unfiltered SELECT admin company_reports",
+          "passed": true
+        },
+        {
+          "name": "DB empty identity denies all rows",
+          "passed": true
+        },
+        {
+          "name": "Transaction resets role and identity",
+          "passed": true
+        },
+        {
+          "name": "20 concurrent requests keep company contexts separate",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company DELETE manager",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign ticket manager",
+          "passed": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company manager",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign message manager",
+          "passed": true
+        },
+        {
+          "name": "DB SPOOF child company manager",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company DELETE engineer",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign ticket engineer",
+          "passed": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company engineer",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign message engineer",
+          "passed": true
+        },
+        {
+          "name": "DB SPOOF child company engineer",
+          "passed": true
+        },
+        {
+          "name": "DB cross-company DELETE viewer",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign ticket viewer",
+          "passed": true
+        },
+        {
+          "name": "DB MOVE ticket to foreign company viewer",
+          "passed": true
+        },
+        {
+          "name": "DB INSERT foreign message viewer",
+          "passed": true
+        },
+        {
+          "name": "DB SPOOF child company viewer",
+          "passed": true
+        },
+        {
+          "name": "Stale staff session loses privilege immediately",
+          "passed": true
+        },
+        {
+          "name": "Inactive account session rejected immediately",
+          "passed": true
+        }
+      ]
+    },
+    "browser": {
+      "passed": 39,
+      "total": 39,
+      "roleScreenVisits": 29,
+      "tests": [
+        {
+          "name": "Screen viewer /portal/dashboard",
+          "passed": true
+        },
+        {
+          "name": "Screen viewer /tenant/reports",
+          "passed": true
+        },
+        {
+          "name": "SLA screen denied viewer",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/sla",
+          "passed": true
+        },
+        {
+          "name": "SLA UI save persists after reload",
+          "passed": true
+        },
+        {
+          "name": "SLA UI invalid order shows useful error",
+          "passed": true
+        },
+        {
+          "name": "SLA mobile no horizontal page overflow",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /app/dashboard",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/tenants",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/users",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/engineers",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/inventory",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/tickets",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/payroll",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/reports",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/projects",
+          "passed": true
+        },
+        {
+          "name": "Screen admin /admin/settings",
+          "passed": true
+        },
+        {
+          "name": "Screen manager /tenant/dashboard",
+          "passed": true
+        },
+        {
+          "name": "Screen manager /tenant/tickets",
+          "passed": true
+        },
+        {
+          "name": "Screen manager /tenant/inventory",
+          "passed": true
+        },
+        {
+          "name": "Screen manager /tenant/reports",
+          "passed": true
+        },
+        {
+          "name": "Screen manager /tenant/settings",
+          "passed": true
+        },
+        {
+          "name": "SLA screen denied manager",
+          "passed": true
+        },
+        {
+          "name": "Screen employee /employee",
+          "passed": true
+        },
+        {
+          "name": "SLA screen denied employee",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/tickets",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/companies",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/rating",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/payroll",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/attendance",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/reports",
+          "passed": true
+        },
+        {
+          "name": "Screen engineer /engineer/network-test",
+          "passed": true
+        },
+        {
+          "name": "SLA screen denied engineer",
+          "passed": true
+        },
+        {
+          "name": "Screen maintenance /app/maintenance-dashboard",
+          "passed": true
+        },
+        {
+          "name": "Screen maintenance /my/payroll",
+          "passed": true
+        },
+        {
+          "name": "SLA screen denied maintenance",
+          "passed": true
+        },
+        {
+          "name": "No uncaught browser errors across screens",
+          "passed": true
+        },
+        {
+          "name": "No API server errors across screens",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "scopeNotes": [
+    "Most browser checks are loading/role smoke checks, not all workflows.",
+    "API/database runner is included; browser runner is not included.",
+    "RLS on 30 tables applies to authenticated request transactions under a non-owner role.",
+    "Owner login/setup path remains privileged, not a production security audit.",
+    "Live external services, existing databases, Windows and production deployment are unverified.",
+    "Formal university rubric/template/deadline not supplied."
+  ],
+  "packagedSourceReproduction": {
+    "freshUnzip": true,
+    "sha256Manifest": "passed",
+    "npmCi": "passed",
+    "typescript": "zero errors",
+    "schemaAndRlsMigration": "passed on new review DB",
+    "documentedNodeEnvFileCommands": "passed",
+    "seed": "passed",
+    "productionBuild": "passed",
+    "apiDatabase": "115/115",
+    "date": "2026-11-22"
+  }
+}

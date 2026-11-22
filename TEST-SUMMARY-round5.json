@@ -1,0 +1,141 @@
+{
+  "round": "round5-final-reviewed",
+  "status": "Local remediation and testing complete; deployment remains pending account/audience/cost and host verification",
+  "testedAt": "2026-11-22T15:23:25.361Z",
+  "environment": {
+    "node": "22",
+    "postgresql": "18.7",
+    "data": "Synthetic, disposable, local only"
+  },
+  "typecheck": "passed",
+  "productionBuild": "passed",
+  "suites": {
+    "security": {
+      "testedAt": "2026-11-22T15:23:21.483Z",
+      "total": 47,
+      "passed": 47,
+      "scope": "Local mocked storage adapter, real PostgreSQL and app routes"
+    },
+    "defaults": {
+      "testedAt": "2026-11-22T15:23:22.457Z",
+      "total": 9,
+      "passed": 9,
+      "scope": "Built production server on loopback, restricted defaults"
+    },
+    "services": {
+      "testedAt": "2026-11-22T15:23:19.802Z",
+      "total": 10,
+      "passed": 10,
+      "scope": "Mock fetch responses; no actual provider calls, no delivery claim"
+    },
+    "startup": {
+      "testedAt": "2026-11-22T15:23:25.361Z",
+      "total": 3,
+      "passed": 3,
+      "scope": "Actual built server startup failure checks"
+    },
+    "compatibility": {
+      "testedAt": "2026-11-22T15:23:19.695Z",
+      "total": 251,
+      "passed": 251,
+      "scope": "60 prior-version insert/select schema fixtures, normalization, rejection and error formatting; local library roundtrips only"
+    },
+    "core": {
+      "testedAt": "2026-11-22T15:23:24.159Z",
+      "total": 115,
+      "passed": 115,
+      "scope": "Actual built app and disposable PostgreSQL on loopback"
+    }
+  },
+  "totalChecks": 435,
+  "allTestProcessesStopped": true,
+  "originalDriveAndGitHub": "Untouched",
+  "currentDefaults": {
+    "publicSignup": "off in hosted mode",
+    "companyDirectory": "off in hosted mode",
+    "setup": "off in hosted mode unless explicitly enabled",
+    "socialLogin": "off unless explicitly enabled",
+    "storage": "off unless explicitly enabled",
+    "emailWhatsAppAI": "off unless explicitly enabled",
+    "fixedAssignmentEmailRecipient": "removed; explicit approved configuration required"
+  },
+  "externalState": {
+    "deployedURL": null,
+    "realEmailDelivery": "not verified",
+    "realWhatsAppDelivery": "not verified",
+    "authenticatedAI": "not verified",
+    "realObjectStorage": "not verified",
+    "browserPushDelivery": "not verified"
+  },
+  "limitations": [
+    "Not a production or full security certification",
+    "File adapter authorization tests use mocked storage; real signed uploads, downloads and provider byte limits remain untested",
+    "Invalid-key HTTP 401 probes demonstrate rejection only, not authenticated integrations",
+    "Historical Web Push mock used a local self-signed certificate and test-only TLS bypass; no actual device delivery established",
+    "Optional unregistered AI chat/image modules remain unchanged and inactive",
+    "Replit migration of database functions/grants and role support must be checked before publishing",
+    "Hosting account, audience, final resource price and outbound recipients are not selected or approved",
+    "Zero reported npm advisories is a timestamped package check, not production security certification."
+  ],
+  "replacedArtifact": "All earlier round5 ZIPs, including round5-final, are superseded by IT-Source-code-round5-final-reviewed.zip",
+  "evidence": "SECURITY-CHECKS-round5.json",
+  "dependencyAudit": {
+    "checkedAt": "2026-11-22T15:15:50.694205+00:00",
+    "completeTree": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "productionDependencies": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencyTreeValidation": "npm ls --all passed with no invalid dependency entries",
+    "versions": {
+      "zod": "4.6.7",
+      "drizzle-zod": "0.8.3",
+      "zod-validation-error": "5.0.0",
+      "@hookform/resolvers": "5.9.2",
+      "express": "4.22.3",
+      "proxy-addr": "2.0.8",
+      "lodash": "4.18.1",
+      "fast-xml-parser": "5.12.1",
+      "qs": "6.17.1",
+      "uuid": "11.1.1",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "drizzle-kit": "0.31.11"
+    }
+  },
+  "visualVerification": {
+    "scope": "Local login screen only, desktop/mobile English and Arabic; actual pixels inspected",
+    "files": [
+      "evidence-round5/login-local-desktop-en.png",
+      "evidence-round5/login-local-mobile-en.png",
+      "evidence-round5/login-local-desktop-ar.png",
+      "evidence-round5/login-local-mobile-ar.png"
+    ],
+    "fixes": [
+      "Removed public demo credential shortcut buttons and default password footer",
+      "Fixed narrow-screen password icon overlap and autofocus scrolling",
+      "Synchronized legacy language context with i18next so Arabic choice and document direction agree",
+      "Replaced unsupported security/compliance, AI analytics and 24-hour-support promotional claims with accurate demo descriptions",
+      "Scaled remember-me checkbox to a proportional 16px visual control; its label remains a larger clickable target"
+    ],
+    "limits": "Not a full UI/browser interaction regression; no published deployment or external screenshot claim"
+  },
+  "hostingResearch": {
+    "checkedAt": "2026-11-22T15:23:29.360523+00:00",
+    "recommendation": "Replit personal-account private demo route first, because the current storage adapter uses its sidecar; not yet account-validated",
+    "browserReadResult": "Guest home/pricing with Log in and Sign up. No authenticated account or plan available in the inspected session. This does not establish whether the user has an account.",
+    "nextGate": "User-selected personal account and read-only plan/credit/access check, then explicit authority for import/resources/audience/cost before execution",
+    "details": "HOSTING-NEXT-STEPS-AR.md"
+  }
+}

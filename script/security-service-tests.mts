@@ -1,0 +1,27 @@
+// Mocked SDK-response tests only. This script never contacts a provider.
+import fs from 'node:fs';
+if(process.env.SECURITY_TEST_ALLOW!=='1')throw new Error('Explicit local test opt-in required');
+const results:any[]=[];const check=(name:string,pass:boolean)=>{results.push({name,pass});console.log((pass?'PASS ':'FAIL ')+name)};
+let calls=0;let status=401;
+globalThis.fetch=(async()=>{calls++;return new Response(JSON.stringify(status===200?{id:'mock-accepted-id'}:{name:'validation_error',message:'mock rejected'}),{status,headers:{'content-type':'application/json'}})}) as any;
+process.env.RESEND_API_KEY='re_mock_only';process.env.RESEND_FROM_EMAIL='sender@review.invalid';process.env.RESEND_ASSIGNMENT_TO='recipient@review.invalid';
+process.env.WHATSAPP_ACCESS_TOKEN='mock-only';process.env.WHATSAPP_PHONE_NUMBER_ID='mock-only';
+const {sendNewTicketNotification,sendTicketAssignmentNotification,sendSecretaryEmail}=await import('../server/services/emailService');
+const {sendWhatsAppMessage}=await import('../server/whatsapp');
+const ticket={ticketId:'mock',ticketTitle:'Synthetic',ticketDescription:'Synthetic',priority:'low',category:'other',companyName:'Review',createdByName:'Review',recipientEmail:'recipient@review.invalid',recipientName:'Review'};
+const assignment={ticketId:'mock',ticketTitle:'Synthetic',ticketDescription:'Synthetic',priority:'low',category:'other',companyName:'Review',assignedEngineerName:'Review',assignedByName:'Review'};
+const email={to:'recipient@review.invalid',subject:'Synthetic test',html:'<p>Synthetic</p>'};
+check('Email disabled despite injected key',await sendNewTicketNotification(ticket)===false);
+check('WhatsApp disabled despite injected token',await sendWhatsAppMessage('0000000000','Synthetic')===false);
+check('No network call while disabled',calls===0);
+process.env.EMAIL_ENABLED='1';
+check('SDK rejection new-ticket returns false',await sendNewTicketNotification(ticket)===false);
+check('SDK rejection assignment returns false',await sendTicketAssignmentNotification(assignment)===false);
+let threw=false;try{await sendSecretaryEmail(email)}catch{threw=true}check('SDK rejection secretary throws, never claims success',threw);
+status=200;
+check('Mock provider acceptance new-ticket',await sendNewTicketNotification(ticket)===true);
+check('Mock provider acceptance assignment',await sendTicketAssignmentNotification(assignment)===true);
+check('Mock provider acceptance secretary',await sendSecretaryEmail(email)===true);
+delete process.env.RESEND_ASSIGNMENT_TO;const before=calls;
+check('No inherited assignment recipient',await sendTicketAssignmentNotification(assignment)===false && calls===before);
+fs.mkdirSync('.security-results',{recursive:true});fs.writeFileSync('.security-results/services.json',JSON.stringify({testedAt:new Date().toISOString(),scope:'Mock fetch responses; no actual provider calls, no delivery claim',results,total:results.length,passed:results.filter(x=>x.pass).length},null,2));process.exitCode=results.some(x=>!x.pass)?1:0;
