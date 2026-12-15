@@ -22,6 +22,14 @@ node --env-file=.env script/security-local-runner.mjs
 
 The runner verifies typecheck/build, runs 251 schema/library compatibility checks, 10 mocked service-response checks, 47 restricted-route/file-authorization checks using a mock storage adapter, 9 built-server default checks, 115 core checks and 3 startup rejection checks. It seeds synthetic records only after the restricted tests, for the local core suite and seed-rejection check. It stops its app children in a finally block. It does not stop your own PostgreSQL server, create databases or drop databases. The recorded review also stopped its separate disposable PostgreSQL process afterward.
 
+The runner also runs the automatic SLA breach suite (`script/sla-breach-tests.mjs`, 45 checks) against the same local server and database. To run that suite on its own, with the app server already listening on loopback:
+
+```text
+REVIEW_TESTS_ALLOW=1 REVIEW_URL=http://127.0.0.1:5111 DATABASE_URL=YOUR_NEW_REVIEW_DATABASE node --import tsx script/sla-breach-tests.mjs
+```
+
+Run these suites with `TZ=UTC`. The application's timestamp-without-time-zone columns are treated as UTC instants, so a host in another time zone shifts computed deadlines and the round4 due-date check fails.
+
 The script needs an unused port 5110. Do not run another application or test suite on that port. Use another NEW EMPTY review database for a rerun because the test records remain in the first database.
 
 Raw results are written to `.security-results/` and `.review-results/`. They may contain temporary session information, synthetic response bodies and local test identifiers. Do not upload these directories. `SECURITY-CHECKS-round5.json` in the delivered archive retains check names and pass/fail values only.

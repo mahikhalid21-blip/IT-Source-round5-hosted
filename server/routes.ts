@@ -32,6 +32,7 @@ import { registerObjectStorageRoutes } from "./replit_integrations/object_storag
 import { sendNewTicketNotification, sendTicketAssignmentNotification, sendSecretaryEmail } from "./services/emailService";
 import { rlsMiddleware } from "./middleware/rls";
 import { sendPushNotification, getVapidPublicKey } from "./services/pushService";
+import { runSlaBreachSweep } from "./services/slaSweep";
 import { notifyNewTicket } from "./whatsapp";
 
 // Rate limiter for login endpoint - max 5 attempts per 15 minutes
@@ -2586,6 +2587,19 @@ export async function registerRoutes(
     }
   });
 
+
+  // Run the automatic SLA breach check now. The sweep itself is a system
+  // process (server/services/slaSweep.ts); this endpoint only gives hosts that
+  // do not keep a background timer a way to trigger it, and is IT-admin only.
+  app.post("/api/admin/sla-sweep", requireAdmin, async (_req: any, res) => {
+    try {
+      const sweep = await runSlaBreachSweep();
+      res.json(sweep);
+    } catch (error) {
+      console.error("SLA breach sweep error:", error);
+      res.status(500).json({ error: "Failed to run the SLA breach check" });
+    }
+  });
 
   // Get engineer dashboard stats
   app.get("/api/engineer/dashboard", requireEngineer, async (req: any, res) => {

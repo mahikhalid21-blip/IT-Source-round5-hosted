@@ -32,7 +32,8 @@ try{
  const defaults={...base,RESTRICTED_DEMO:'1',REPL_ID:'unused-test-id'};
  await start(defaults);run(['node','script/security-default-tests.mjs'],defaults);await stop();
  run(['node','--import','tsx','-e',"import('./server/seed.ts').then(m=>m.seed()).then(()=>process.exit(0))"]);
- await start(base);run(['node','script/review-round4-tests.mjs'],{...base,REVIEW_TESTS_ALLOW:'1'});await stop();
+ await start(base);run(['node','script/review-round4-tests.mjs'],{...base,REVIEW_TESTS_ALLOW:'1'});
+ run(['node','--import','tsx','script/sla-breach-tests.mjs'],{...base,REVIEW_TESTS_ALLOW:'1'});await stop();
  rejection('Known seed passwords rejected',{...base,RESTRICTED_DEMO:'1'},'Known seed password found');
  const missing={...base};delete missing.SESSION_SECRET;rejection('Missing session secret rejected',missing,'SESSION_SECRET');
  rejection('Same session and setup secrets rejected',{...base,SETUP_SECRET:base.SESSION_SECRET},'Use different SESSION_SECRET');

@@ -13,6 +13,35 @@ import type { SlaRule } from "@shared/schema";
 
 const priorities = ["critical", "high", "medium", "low"] as const;
 const defaults = { critical: [1, 4], high: [4, 8], medium: [8, 24], low: [24, 72] };
+
+function BreachCheck() {
+  const { toast } = useToast();
+  const run = useMutation({
+    mutationFn: async () => (await apiRequest("POST", "/api/admin/sla-sweep")).json(),
+    onSuccess: (sweep: { ticketsBreached?: number; tenantsScanned?: number }) => {
+      const breached = sweep?.ticketsBreached ?? 0;
+      toast({
+        title: "Breach check finished",
+        description: breached
+          ? `${breached} ticket(s) marked breached and the responsible people notified.`
+          : "No new breaches. Every open ticket is still inside its deadline.",
+      });
+      queryClient.invalidateQueries({ queryKey: ["/api/tickets"] });
+      queryClient.invalidateQueries({ queryKey: ["/api/notifications"] });
+    },
+    onError: (e: Error) => toast({ title: "Breach check failed", description: e.message, variant: "destructive" }),
+  });
+  return <Card>
+    <CardHeader><CardTitle>Automatic breach check</CardTitle>
+      <CardDescription>Runs by itself every few minutes: any open ticket past its response or resolution deadline is marked breached, added to its timeline, and the company admins and the assigned engineer are notified. You can also run it now.</CardDescription></CardHeader>
+    <CardContent className="space-y-3">
+      <Button type="button" onClick={() => run.mutate()} disabled={run.isPending}>
+        {run.isPending ? "Checking..." : "Run breach check now"}
+      </Button>
+      <p className="text-sm text-muted-foreground">A ticket is marked once. Running the check again does not create a second event or a second notification.</p>
+    </CardContent>
+  </Card>;
+}
 function RuleEditor({ priority, rule }: { priority: typeof priorities[number]; rule?: SlaRule }) {
   const { toast } = useToast();
   const [name, setName] = useState(rule?.name || `${priority[0].toUpperCase() + priority.slice(1)} priority`);
@@ -61,6 +90,7 @@ export default function SlaSettings() {
     <div className="mb-6"><h1 className="text-3xl font-heading font-bold">SLA Settings</h1>
       <p className="text-muted-foreground mt-2">Set response and resolution deadlines for each ticket priority.</p>
       <p className="mt-3 text-sm border rounded-md p-3 bg-muted/30">Changes apply to new tickets only. Hours are elapsed clock hours, not business hours. Existing ticket deadlines do not change.</p></div>
+    {user.isSystemAdmin && <div className="mb-6"><BreachCheck /></div>}
     {isLoading && <p role="status">Loading SLA rules...</p>}
     {error && <div role="alert"><p>Could not load SLA rules. No rules have been changed.</p><Button onClick={() => refetch()}>Retry</Button></div>}
     {data && <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">{priorities.map(p => {

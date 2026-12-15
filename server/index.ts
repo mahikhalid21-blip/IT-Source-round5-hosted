@@ -7,6 +7,7 @@ import { serveStatic } from "./static";
 import { createServer } from "http";
 import { pool } from "./db";
 import { verifyReviewIsolation } from "./verifyIsolation";
+import { startSlaBreachScheduler } from "./services/slaSweep";
 
 requireConfiguredSecrets();
 export const app = express();
@@ -126,6 +127,11 @@ export const ready = (async () => {
     }
   }
   await registerRoutes(httpServer, app);
+
+  // Mark overdue tickets as breached and notify the responsible people.
+  // Long-running hosts get a timer; serverless hosts trigger the same check
+  // through POST /api/admin/sla-sweep. Set SLA_SWEEP_INTERVAL_MINUTES=0 to off.
+  startSlaBreachScheduler();
 
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
     const status = err.status || err.statusCode || 500;
