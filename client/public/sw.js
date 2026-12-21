@@ -1,4 +1,4 @@
-const CACHE_NAME = 'itsource-v1';
+const CACHE_NAME = 'itpulse-v1';
 const STATIC_ASSETS = [
   '/',
   '/manifest.json',
@@ -133,7 +133,7 @@ self.addEventListener('push', function(event) {
     };
 
     event.waitUntil(
-      self.registration.showNotification(payload.title || 'IT Source', options)
+      self.registration.showNotification(payload.title || 'IT Pulse', options)
     );
   } catch (error) {
     console.error('Error processing push notification:', error);

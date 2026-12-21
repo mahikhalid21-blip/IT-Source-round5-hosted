@@ -190,7 +190,7 @@ export async function sendNewTicketNotification(data: NewTicketEmailData): Promi
             </div>
           </div>
           <div class="footer">
-            <p>IT Source - Management System</p>
+            <p>IT Pulse - Management System</p>
             <p>This email was sent automatically. Please do not reply.</p>
             <p>هذا البريد الإلكتروني تم إرساله تلقائياً. يرجى عدم الرد عليه.</p>
           </div>
@@ -368,7 +368,7 @@ export async function sendTicketAssignmentNotification(data: TicketAssignmentEma
             </div>
           </div>
           <div class="footer">
-            <p>IT Source - Management System</p>
+            <p>IT Pulse - Management System</p>
             <p>This email was sent automatically. Please do not reply.</p>
             <p>هذا البريد الإلكتروني تم إرساله تلقائياً. يرجى عدم الرد عليه.</p>
           </div>

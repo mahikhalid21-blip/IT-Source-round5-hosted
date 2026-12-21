@@ -1,6 +1,6 @@
 {
-  "name": "IT Source - Management System",
-  "short_name": "IT Source",
+  "name": "IT Pulse - Management System",
+  "short_name": "IT Pulse",
   "description": "Enterprise IT service management platform for managing assets, tickets, and field visits",
   "start_url": "/",
   "scope": "/",

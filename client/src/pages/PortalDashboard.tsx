@@ -282,9 +282,9 @@ export default function PortalDashboard() {
     <div className="min-h-screen bg-background">
       <header className="sticky top-0 z-30 h-14 bg-card border-b border-border flex items-center justify-between px-4 md:px-6">
         <div className="flex items-center gap-3">
-          <img src={logoImage} alt="IT Source" className="w-8 h-8 rounded-lg" />
+          <img src={logoImage} alt="IT Pulse" className="w-8 h-8 rounded-lg" />
           <div>
-            <span className="font-bold text-foreground">IT Source</span>
+            <span className="font-bold text-foreground">IT Pulse</span>
             <Badge variant="secondary" className="ml-2 text-xs">Client Portal</Badge>
           </div>
         </div>

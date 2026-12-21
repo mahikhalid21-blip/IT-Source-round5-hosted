@@ -70,7 +70,7 @@ export default function EngineerLayout({ children }: { children: React.ReactNode
           <span className="text-white font-bold text-lg">IT</span>
         </div>
         <div className="flex-1">
-          <div className="font-bold text-base text-cyan-100">IT Source</div>
+          <div className="font-bold text-base text-cyan-100">IT Pulse</div>
           <span className="text-[10px] text-cyan-400/70">IT Representative Portal</span>
         </div>
       </div>

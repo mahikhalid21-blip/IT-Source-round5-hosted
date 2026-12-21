@@ -108,7 +108,7 @@ export default function SetupPage() {
       <Card className="w-full max-w-md border-0 shadow-xl">
         <CardHeader className="text-center pb-2">
           <div className="flex justify-center mb-4">
-            <img src={logoImage} alt="IT Source" className="w-16 h-16" />
+            <img src={logoImage} alt="IT Pulse" className="w-16 h-16" />
           </div>
           <CardTitle className="text-2xl font-bold flex items-center justify-center gap-2">
             <Settings className="w-6 h-6 text-primary" />

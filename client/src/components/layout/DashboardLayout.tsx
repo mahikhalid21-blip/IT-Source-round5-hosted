@@ -261,10 +261,10 @@ export default function DashboardLayout({ children, isAdmin = false }: { childre
           "h-14 flex items-center px-4 border-b border-slate-100 dark:border-slate-800",
           isCollapsed ? "justify-center" : "gap-3"
         )}>
-          <img src={logoImage} alt="IT Source" className="w-8 h-8 rounded-lg object-contain shrink-0" />
+          <img src={logoImage} alt="IT Pulse" className="w-8 h-8 rounded-lg object-contain shrink-0" />
           {!isCollapsed && (
             <div className="flex-1 min-w-0">
-              <div className="font-semibold text-sm text-slate-800 dark:text-slate-100 truncate">IT Source</div>
+              <div className="font-semibold text-sm text-slate-800 dark:text-slate-100 truncate">IT Pulse</div>
               {isAdmin && <span className="text-[11px] text-slate-400 font-normal">Admin Panel</span>}
             </div>
           )}

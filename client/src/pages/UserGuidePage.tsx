@@ -232,7 +232,7 @@ function downloadPdf(section: RoleSection): void {
     doc.setFont("helvetica", "normal");
     doc.setFontSize(8);
     doc.setTextColor(160, 160, 160);
-    doc.text("IT Source — User Guide", margin, pageH - 8);
+    doc.text("IT Pulse — User Guide", margin, pageH - 8);
     doc.text(`Page ${pageNum}`, pageW - margin, pageH - 8, { align: "right" });
     doc.setTextColor(0, 0, 0);
   };
@@ -260,7 +260,7 @@ function downloadPdf(section: RoleSection): void {
   doc.setTextColor(255, 255, 255);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(26);
-  doc.text("IT Source", margin, 32);
+  doc.text("IT Pulse", margin, 32);
 
   doc.setFontSize(13);
   doc.setFont("helvetica", "normal");
@@ -345,7 +345,7 @@ function downloadPdf(section: RoleSection): void {
 
   addFooter();
 
-  doc.save(`IT-Source-Guide-${section.id}.pdf`);
+  doc.save(`IT-Pulse-Guide-${section.id}.pdf`);
 }
 
 interface GuideContentProps {

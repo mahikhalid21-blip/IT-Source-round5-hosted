@@ -58,8 +58,8 @@ export default function LandingPage() {
       <Card className="w-full max-w-sm card-odoo">
         <CardHeader className="text-center pb-2">
           <div className="flex flex-col items-center gap-3 mb-2">
-            <img src={logo} alt="IT Source" className="w-14 h-14 rounded-xl shadow-sm" />
-            <h1 className="text-2xl font-bold tracking-tight text-foreground">IT Source - Management System</h1>
+            <img src={logo} alt="IT Pulse" className="w-14 h-14 rounded-xl shadow-sm" />
+            <h1 className="text-2xl font-bold tracking-tight text-foreground">IT Pulse - Management System</h1>
           </div>
           <p className="text-sm text-muted-foreground">Login to your account</p>
         </CardHeader>

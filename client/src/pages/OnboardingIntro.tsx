@@ -11,14 +11,14 @@ import {
   Building2,
   LogIn,
 } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo-on-dark.png";
 
 const SLIDE_DURATION = 4000;
 
 const slides = [
   {
     icon: <Server className="w-16 h-16 text-violet-400" />,
-    headline: "IT Source Management System",
+    headline: "IT Pulse Management System",
     caption: "A unified platform to manage every aspect of your organization's IT operations",
     gradient: "from-violet-900/60 via-slate-900 to-slate-950",
     accent: "violet",
@@ -143,8 +143,8 @@ export default function OnboardingIntro({ onDone }: OnboardingIntroProps = {}) {
         transition={{ duration: 0.5 }}
         className="absolute top-5 left-6 z-20 flex items-center gap-2"
       >
-        <img src={logo} alt="IT Source" className="w-9 h-9 rounded-lg" />
-        <span className="text-sm font-semibold text-slate-300 hidden sm:block">IT Source</span>
+        <img src={logo} alt="IT Pulse" className="w-9 h-9 rounded-lg" />
+        <span className="text-sm font-semibold text-slate-300 hidden sm:block">IT Pulse</span>
       </motion.div>
 
       {/* Slide content */}

@@ -456,9 +456,9 @@ export default function EmployeePortal() {
       <header className="sticky top-0 z-50 bg-card border-b blur-header safe-area-top">
         <div className="container mx-auto px-4 h-14 md:h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <img src={logoImage} alt="IT Source" className="w-9 h-9 md:w-10 md:h-10 rounded-lg" />
+            <img src={logoImage} alt="IT Pulse" className="w-9 h-9 md:w-10 md:h-10 rounded-lg" />
             <div>
-              <h1 className="font-bold text-base md:text-lg">IT Source</h1>
+              <h1 className="font-bold text-base md:text-lg">IT Pulse</h1>
               <p className="text-[10px] md:text-xs text-muted-foreground">Employee Portal</p>
             </div>
           </div>

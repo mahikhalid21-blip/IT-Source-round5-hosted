@@ -11,7 +11,7 @@ import { refreshCurrentUser, useCurrentUser } from "@/hooks/useCurrentUser";
 import { useToast } from "@/hooks/use-toast";
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import logoImage from "@/assets/logo.png";
+import logoImage from "@/assets/logo-on-dark.png";
 
 function getHomeRouteForRole(user: any): string {
   if (user.isEngineer || user.role === "engineer") {
@@ -107,10 +107,10 @@ export default function LoginPage() {
         
         <div className="relative z-10 flex flex-col justify-center items-center w-full p-12">
           <div className="bg-white/10 backdrop-blur-sm p-6 rounded-3xl mb-8 shadow-2xl ring-1 ring-white/20">
-            <img src={logoImage} alt="IT Source" className="w-28 h-28" />
+            <img src={logoImage} alt="IT Pulse" className="w-28 h-28" />
           </div>
           
-          <h1 className="text-5xl font-heading font-bold text-white mb-3 tracking-tight">IT Source - Management System</h1>
+          <h1 className="text-5xl font-heading font-bold text-white mb-3 tracking-tight">IT Pulse - Management System</h1>
           <p className="text-lg text-white/80 text-center max-w-md mb-2">
             {t('app.tagline')}
           </p>
@@ -161,7 +161,7 @@ export default function LoginPage() {
         </div>
         <div className="w-full max-w-lg">
           <div className="lg:hidden flex flex-col items-center mb-6">
-            <img src={logoImage} alt="IT Source" className="w-16 h-16 mb-3" />
+            <img src={logoImage} alt="IT Pulse" className="w-16 h-16 mb-3" />
             <h1 className="text-xl font-heading font-bold text-slate-900 dark:text-white">{t('app.name')}</h1>
           </div>
 

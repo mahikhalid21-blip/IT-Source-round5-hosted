@@ -40,13 +40,13 @@ export default function AdminSettings() {
           <Card>
             <CardHeader>
               <CardTitle>Platform Configuration</CardTitle>
-              <CardDescription>Basic settings for the IT Source - Management System platform.</CardDescription>
+              <CardDescription>Basic settings for the IT Pulse - Management System platform.</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
                   <Label htmlFor="app-name">Application Name</Label>
-                  <Input id="app-name" defaultValue="IT Source - Management System" />
+                  <Input id="app-name" defaultValue="IT Pulse - Management System" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="support-email">Support Email</Label>
