@@ -218,6 +218,14 @@ export default function TicketSystem() {
 
   const handleCreateTicket = (e: React.FormEvent) => {
     e.preventDefault();
+    if (showTenantSelector && !selectedTenantId) {
+      toast({
+        title: "Choose a company first",
+        description: "Pick the company in the Select Company filter above, then create the ticket.",
+        variant: "destructive",
+      });
+      return;
+    }
     createMutation.mutate({
       title: newTitle,
       description: newDescription,
@@ -302,6 +310,11 @@ export default function TicketSystem() {
                 <DialogDescription>
                   Describe your issue. Our support team will respond shortly.
                 </DialogDescription>
+                {showTenantSelector && !selectedTenantId && (
+                  <p className="text-sm text-amber-600" data-testid="tenant-required-hint">
+                    Choose a company in the Select Company filter above before creating a ticket.
+                  </p>
+                )}
               </DialogHeader>
               <form onSubmit={handleCreateTicket} className="space-y-4 py-4">
                 <div className="grid grid-cols-2 gap-4">

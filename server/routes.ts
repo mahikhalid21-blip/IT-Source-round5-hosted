@@ -856,6 +856,13 @@ export async function registerRoutes(
         return res.status(403).json({ error: "Company managers cannot create IT staff roles." });
       }
       if (hostedDemo && validation.data.password.length < 12) return res.status(400).json({ error: "Use at least 12 characters" });
+
+      // Reject a duplicate username with a clear message instead of a generic 500
+      const usernameTaken = await storage.getUserByUsername(validation.data.username);
+      if (usernameTaken) {
+        return res.status(409).json({ error: "That username is already taken" });
+      }
+
       const hashedPassword = await bcrypt.hash(validation.data.password, 10);
       const userData = { ...validation.data, password: hashedPassword, tenantId };
       
@@ -868,8 +875,12 @@ export async function registerRoutes(
       const user = await storage.createUser(userData);
       const { password: _, ...userWithoutPassword } = user;
       res.status(201).json(userWithoutPassword);
-    } catch (error) {
+    } catch (error: any) {
       console.error("Create user error:", error);
+      // Unique constraint on username (or email) still means a clear conflict, not a server error
+      if (error?.code === '23505' || /duplicate key/i.test(String(error?.message || ''))) {
+        return res.status(409).json({ error: "That username is already taken" });
+      }
       res.status(500).json({ error: "Failed to create user" });
     }
   });
@@ -1495,6 +1506,12 @@ export async function registerRoutes(
 
   app.post("/api/tickets", async (req: any, res) => {
     try {
+      // An administrator has no company of their own: say plainly that one must be chosen,
+      // instead of failing schema validation with a field-level message.
+      if (req.session?.isSystemAdmin && !req.body?.tenantId) {
+        return res.status(400).json({ error: "Select a company before creating a ticket" });
+      }
+
       const validation = insertTicketSchema.safeParse(req.body);
       if (!validation.success) {
         return res.status(400).json({ error: fromZodError(validation.error).message });
@@ -1504,9 +1521,9 @@ export async function registerRoutes(
       
       // Authorization: Non-admins can only create tickets for their own tenant
       if (req.session?.isSystemAdmin) {
-        // Admins can create tickets for any tenant
+        // Admins can create tickets for any tenant, but must name one
         if (!tenantId) {
-          return res.status(400).json({ error: "Tenant ID is required" });
+          return res.status(400).json({ error: "Select a company before creating a ticket" });
         }
       } else if (req.session?.tenantId) {
         // Tenant users must create tickets for their own tenant only
